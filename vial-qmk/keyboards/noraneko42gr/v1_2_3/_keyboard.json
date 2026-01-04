@@ -1,0 +1,95 @@
+{
+    "keyboard_name": "noraneko42gr_v1.2.3", 
+    "manufacturer": "coffeebreak-chicken",
+    "maintainer": "coffeebreak-chicken",
+    "url": "https://github.com/coffeebreak-chicken/Keyboard",
+    "usb": {
+        "vid": "0x355D",               // Vial プロジェクト
+        "pid": "0x6775",               // 「g」、「r」ASCII値「67」、「72」にv1.2.3の3を加える
+        "device_version": "0.0.1"
+    },
+    "processor": "RP2040",           // RP2040のMCU
+    "bootloader": "rp2040",          // RP2040で一般的なブートローダー
+    "diode_direction": "COL2ROW",
+    "features": {
+        "bootmagic": false,
+        "command": false,
+        "console": false,
+        "extrakey": true,
+        "mousekey": true,
+        "nkro": false
+    },
+    "matrix_pins": {
+        "rows": [
+            "GP12",                      // ROW0
+            "GP2",                       // ROW1
+            "GP1",                       // ROW2
+            "GP0"                        // ROW3
+            ],
+        "cols": [
+            "GP5",                       // COL0
+            "GP13",                      // COL1
+            "GP14",                      // COL2
+            "GP15",                      // COL3
+            "GP26",                      // COL4
+            "GP6",                       // COL5
+            "GP7",                       // COL6
+            "GP8",                       // COL7
+            "GP9",                       // COL8
+            "GP10",                      // COL9
+            "GP11",                      // COL10
+            "GP27"                       // COL11
+            ],
+    },
+    "layouts": {
+        "LAYOUT": {
+            "layout": [
+                {"matrix": [0, 0],  "x": 0,     "y": 0},
+                {"matrix": [0, 1],  "x": 1,     "y": 0},
+                {"matrix": [0, 2],  "x": 2,     "y": 0},
+                {"matrix": [0, 3],  "x": 3,     "y": 0},
+                {"matrix": [0, 4],  "x": 4,     "y": 0},
+                {"matrix": [0, 5],  "x": 5,     "y": 0},
+                {"matrix": [0, 6],  "x": 6.75,  "y": 0},
+                {"matrix": [0, 7],  "x": 7.75,  "y": 0},
+                {"matrix": [0, 8],  "x": 8.75,  "y": 0},
+                {"matrix": [0, 9],  "x": 9.75,  "y": 0},
+                {"matrix": [0, 10], "x": 10.75, "y": 0},
+                {"matrix": [0, 11], "x": 11.75, "y": 0},
+                
+                {"matrix": [1, 0],  "x": 0,     "y": 1, "w": 1.25},
+                {"matrix": [1, 1],  "x": 1,     "y": 1},
+                {"matrix": [1, 2],  "x": 2,     "y": 1},
+                {"matrix": [1, 3],  "x": 3,     "y": 1},
+                {"matrix": [1, 4],  "x": 4,     "y": 1},
+                {"matrix": [1, 5],  "x": 5,     "y": 1},
+                {"matrix": [1, 6],  "x": 6.75,  "y": 1},
+                {"matrix": [1, 7],  "x": 7.75,  "y": 1},
+                {"matrix": [1, 8],  "x": 8.75,  "y": 1},
+                {"matrix": [1, 9],  "x": 9.75,  "y": 1},
+                {"matrix": [1, 10], "x": 10.25, "y": 1, "w": 1.75},
+                
+                {"matrix": [2, 0],  "x": 0,     "y": 2, "w": 1.75},
+                {"matrix": [2, 1],  "x": 1,     "y": 2},
+                {"matrix": [2, 2],  "x": 2,     "y": 2},
+                {"matrix": [2, 3],  "x": 3,     "y": 2},
+                {"matrix": [2, 4],  "x": 4,     "y": 2},
+                {"matrix": [2, 5],  "x": 5,     "y": 2},
+                {"matrix": [2, 6],  "x": 6.75,  "y": 2},
+                {"matrix": [2, 7],  "x": 7.75,  "y": 2},
+                {"matrix": [2, 8],  "x": 8.75,  "y": 2},
+                {"matrix": [2, 9],  "x": 9.75,  "y": 2},
+                {"matrix": [2, 10], "x": 10.75, "y": 2, "w": 1.25},
+                
+                {"matrix": [3, 1],  "x": 0,     "y": 3},
+                {"matrix": [3, 2],  "x": 1,     "y": 3, "w": 1.25},
+                {"matrix": [3, 3],  "x": 2,     "y": 3, "w": 1.25},
+                {"matrix": [3, 4],  "x": 3,     "y": 3, "w": 2.75},
+                {"matrix": [3, 7],  "x": 5,     "y": 3, "w": 2.25},
+                {"matrix": [3, 8],  "x": 6.75,  "y": 3, "w": 1.25},
+                {"matrix": [3, 10], "x": 8.75,  "y": 3, "w": 1.25},
+                {"matrix": [3, 11], "x": 9.75,  "y": 3},
+            ]
+        }
+    }
+}

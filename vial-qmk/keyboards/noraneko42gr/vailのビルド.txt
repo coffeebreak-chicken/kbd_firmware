@@ -1,0 +1,4 @@
+sudo service docker start
+cd vial-qmk
+util/docker_build.sh noraneko42gr/v1_2_3:vial
+sudo service docker stop
